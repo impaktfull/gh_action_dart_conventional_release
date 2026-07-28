@@ -31,6 +31,6 @@
   },
   "devDependencies": {
     "jest": "^25.2.7",
-    "standard": "^14.3.3"
+    "standard": "^17.1.2"
   }
 }
